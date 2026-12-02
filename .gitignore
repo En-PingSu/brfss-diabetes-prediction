@@ -1,0 +1,10 @@
+# Raw BRFSS 2024 files (about 2 GB); download them from the CDC (see README)
+*.XPT
+*.XPT *
+*.ASC
+*.ASC *
+data/LLCP2024*
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
